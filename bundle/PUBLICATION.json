@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.e357.publication.v1",
+ "evolution": "E357",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "published_at": "2026-11-26T13:03:23Z",
+ "verdict": "DOCKET_VERIFIED",
+ "merkle_root": "7ade9e387cc35ef934e5bc7daea68278a0f55bebf21bc999eadf029e37515fa2",
+ "seal": "OMEGA-000000373",
+ "seal_verdict": "ALLOWED",
+ "scope": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)",
+ "surfaces": {
+  "cainstudio": "https://cainstudio.online/e357.html",
+  "mcpgate": "https://mcpgate.online/e357.html",
+  "clawx": "https://clawx.click/e357.html",
+  "huggingface": "https://huggingface.co/spaces/vicentenoriega/CAIN-42"
+ },
+ "verifier": "verify_e357_offline.py",
+ "verifier_checks": "21/21",
+ "tamper": "16/16 rejected",
+ "external_review": "NOT_OBTAINED",
+ "limits_count": 6
+}

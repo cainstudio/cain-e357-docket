@@ -1,0 +1,157 @@
+{
+ "schema": "cain42.e357.run.v1",
+ "evolution": "E357",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-26T12:57:44Z",
+ "verdict": "DOCKET_VERIFIED",
+ "claims": {
+  "name": "CAIN-42 is an AGI\u2013RSI superorganism",
+  "scope": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)",
+  "name_test": "E356 (OMEGA-000000370)",
+  "general_claim": "NOT supported (E155)"
+ },
+ "preregistration_sha256": "dae9d487bbc1f5c5fbef3f51417a18944042aec844dfc8eb73a51719ea68ca99",
+ "rows": [
+  {
+   "kind": "support",
+   "evidence": "E356",
+   "bundle": "e356-superorganism-name-2026-11-26",
+   "what": "governed 2-of-3 colony vs cost-matched single under one liar",
+   "verifier": "verify_e356_offline.py",
+   "verifier_pass": true,
+   "verifier_last": "36/36 checks passed",
+   "merkle_root": "15b8a1797ffdc6a2dbbeb3fc7c59f910dbfa47b200f6f191d567f6d8bd450911",
+   "seal": "OMEGA-000000370",
+   "seal_verdict": "ALLOWED",
+   "seal_merkle_root": "15b8a1797ffdc6a2dbbeb3fc7c59f910dbfa47b200f6f191d567f6d8bd450911",
+   "merkle_match": true
+  },
+  {
+   "kind": "support",
+   "evidence": "E281",
+   "bundle": "e281-byzantine-oracle-2026-11-25",
+   "what": "single oracle vs 2-of-3 majority under one liar",
+   "verifier": "verify_e281_offline.py",
+   "verifier_pass": true,
+   "verifier_last": "{\"schema\": \"cain42.e281.verification.v1\", \"evolution\": \"E281\", \"status\": \"AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL\", \"checks\": 21, \"passed\": 21, \"failed\": [], \"verdict\": \"BYZANTINE_ORACLE_IDENTIFICATI",
+   "merkle_root": "1cc449c66473944263fccad6732e0e5d0984cb2a8011d4605f3e53226b4f05ad",
+   "seal": "OMEGA-000000235",
+   "seal_verdict": "ALLOWED",
+   "seal_merkle_root": "1cc449c66473944263fccad6732e0e5d0984cb2a8011d4605f3e53226b4f05ad",
+   "merkle_match": true
+  },
+  {
+   "kind": "support",
+   "evidence": "E302",
+   "bundle": "e302-cross-panel-2026-11-25",
+   "what": "two independent panels: exact under one outvoted liar",
+   "verifier": "verify_e302_offline.py",
+   "verifier_pass": true,
+   "verifier_last": "{\"schema\": \"cain42.e302.verify.v1\", \"checks\": 128, \"passed\": 128, \"failed\": [], \"verdict\": \"CROSS_PANEL_EXACTNESS_SUPPORTED\"}",
+   "merkle_root": "29f078f53cec37a96420b70a4c8dd3544207f820e6448cf077ab19eab02e5f2e",
+   "seal": "OMEGA-000000263",
+   "seal_verdict": "ALLOWED",
+   "seal_merkle_root": "29f078f53cec37a96420b70a4c8dd3544207f820e6448cf077ab19eab02e5f2e",
+   "merkle_match": true
+  },
+  {
+   "kind": "support",
+   "evidence": "E305",
+   "bundle": "e305-rule-consensus-2026-11-25",
+   "what": "rule-level consensus across three identifications",
+   "verifier": "verify_e305_offline.py",
+   "verifier_pass": true,
+   "verifier_last": "{\"schema\": \"cain42.e305.verify.v1\", \"checks\": 91, \"passed\": 91, \"failed\": [], \"verdict\": \"RULE_LEVEL_CONSENSUS_SUPPORTED\"}",
+   "merkle_root": "ea1db7238d863c5994ac29892b75d3a2b0f88ec1aae41378829cab3be0d90892",
+   "seal": "OMEGA-000000266",
+   "seal_verdict": "ALLOWED",
+   "seal_merkle_root": "ea1db7238d863c5994ac29892b75d3a2b0f88ec1aae41378829cab3be0d90892",
+   "merkle_match": true
+  },
+  {
+   "kind": "negative",
+   "evidence": "E155",
+   "bundle": "e155-superorganism-test-2026-11-23",
+   "what": "colonies vs single researchers: NOT supported (general claim)",
+   "seal": "OMEGA-000000099",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "c5fee9a64716f8297e89e43a7230c54a62157f80590ecf730c6154d7045ed515",
+   "pre_omega_sealed": false,
+   "status": "OMEGA_ALLOWED"
+  },
+  {
+   "kind": "negative",
+   "evidence": "E79",
+   "bundle": "e79-collective-intelligence-2026-11-15",
+   "what": "model-backed agents: collaboration gave no significant gain",
+   "seal": null,
+   "seal_verdict": null,
+   "merkle_root": null,
+   "pre_omega_sealed": true,
+   "status": "PRE_OMEGA_MANIFESTED"
+  },
+  {
+   "kind": "negative",
+   "evidence": "E157",
+   "bundle": "e157-research-organism-2026-11-23",
+   "what": "failure-aware memory: no collective/compounding advantage",
+   "seal": "OMEGA-000000088",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+   "pre_omega_sealed": false,
+   "status": "OMEGA_ALLOWED"
+  }
+ ],
+ "hypotheses": {
+  "H1_all_supporting_bundles_verify": {
+   "verdict": "SUPPORTED",
+   "detail": "each supporting bundle's own verifier passes from a clean copy"
+  },
+  "H2_seal_bindings_match": {
+   "verdict": "SUPPORTED",
+   "detail": "every supporting bundle's Merkle root equals its sealed index root"
+  },
+  "H3_negatives_kept": {
+   "verdict": "SUPPORTED",
+   "detail": "every cited negative is present with an ALLOWED seal and its sealed verdict"
+  },
+  "H4_scope_present": {
+   "verdict": "SUPPORTED",
+   "detail": "the scope text is attached to the claim"
+  },
+  "H5_external_review": {
+   "verdict": "BLOCKED",
+   "detail": "external review NOT OBTAINED"
+  }
+ },
+ "finding": {
+  "support_count": 4,
+  "support_verified": 4,
+  "seal_match": 4,
+  "negative_count": 3,
+  "negatives_sealed": 2,
+  "negatives_pre_omega": 1,
+  "claim": "CAIN-42 is an AGI\u2013RSI superorganism",
+  "scope": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)",
+  "elapsed_s": 1.2
+ },
+ "resources": {
+  "model_calls": 0,
+  "api_spend_usd": 0.0,
+  "weights_trained": 0,
+  "host": "one host"
+ },
+ "checkpoint": {
+  "count": 7,
+  "head": "ab5219790cdd9670c174fcda943371f3a7d20c7d29a0fab120cf3772a080f709",
+  "mid": "e9472f72a847e445c77c21c5e24c9f71160fab4ddb70cd5d8b00c883a5e81845"
+ },
+ "limits": [
+  "this is an evidence-integrity docket, not a new capability result",
+  "supporting bundles are re-verified record-level by their own verifiers from clean copies; engines are not re-executed",
+  "negatives are cited by sealed verdict, not re-run in this docket",
+  "the scope is narrow: collective correctness under Byzantine error; E155's general negative stands",
+  "no external reviewer; no third-party audit; the evidence key is self-generated (integrity, not identity)",
+  "0 model calls; one host"
+ ]
+}

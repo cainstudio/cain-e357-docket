@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.e357.deviations.v1",
+ "evolution": "E357",
+ "deviations": [
+  {
+   "id": "D1",
+   "when": "pre-result",
+   "text": "The first docket classified an ALLOWED OMEGA seal as the only acceptable negative status, but E79 predates the OMEGA seal scheme (2026-11-23). Negatives are now OMEGA_ALLOWED or PRE_OMEGA_SEALED (a Merkle root at publication). No cited bundle, support result, scope or verdict rule changed; no docket was signed."
+  }
+ ],
+ "note": "D1 is a classification fix for a pre-OMEGA sealed bundle; no measurement."
+}

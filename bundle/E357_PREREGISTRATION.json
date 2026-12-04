@@ -1,0 +1,45 @@
+{
+ "schema": "cain42.e357.preregistration.v1",
+ "evolution": "E357",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "written_at": "2026-11-26T12:56:39Z",
+ "head_at_freeze": "f45497d281f757bc906bc45a1a6dbd994cb3dd9c",
+ "title": "Superorganism Evidence Docket",
+ "question": "The scoped name is only as strong as the record behind it. Can a signed docket collect the supporting and the contradicting sealed results, re-verify every supporting bundle from a clean copy, bind each to its OMEGA seal and Merkle root, and state the scope?",
+ "scope": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)",
+ "design": {
+  "support": [
+   "E356 (name test)",
+   "E281 (Byzantine oracle)",
+   "E302 (cross-panel)",
+   "E305 (rule consensus)"
+  ],
+  "negatives": [
+   "E155 (general colonies vs single)",
+   "E79 (no collective gain)",
+   "E157 (no collective advantage)"
+  ],
+  "verification": "each supporting bundle's own verifier run from a clean copy; Merkle root compared with the sealed index",
+  "verdict_rule": "DOCKET_VERIFIED iff all supporting bundles verify and match their seals, every negative is present and sealed ALLOWED, and the scope is attached",
+  "external": "NOT_OBTAINED"
+ },
+ "hypotheses": {
+  "H1_all_supporting_bundles_verify": "each supporting bundle's verifier passes from a clean copy",
+  "H2_seal_bindings_match": "every supporting Merkle root equals its sealed index root",
+  "H3_negatives_kept": "every cited negative is present with an ALLOWED seal and its sealed verdict",
+  "H4_scope_present": "the scope text is attached",
+  "H5_external_review": "external review is BLOCKED"
+ },
+ "engine_sha256": {
+  "cain/cain2027/e357/run.py": "75c66b745722d35108b695cd44ba8aec001f6244505bf8a65ef5fb0db0451dcc"
+ },
+ "salt_commitment_sha256": {},
+ "limits": [
+  "evidence-integrity result, not a new capability",
+  "record-level re-verification; engines are not re-executed",
+  "negatives are cited by sealed verdict, not re-run here",
+  "scope is narrow; E155 general negative stands",
+  "no external reviewer; no third-party audit; self-generated evidence key",
+  "0 model calls; one host"
+ ]
+}

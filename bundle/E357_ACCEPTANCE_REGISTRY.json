@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.e357.acceptance.v1",
+ "evolution": "E357",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "DOCKET_VERIFIED",
+ "criteria": [
+  {
+   "criterion": "support_verified",
+   "value": "4/4"
+  },
+  {
+   "criterion": "seal_match",
+   "value": "4/4"
+  },
+  {
+   "criterion": "negatives",
+   "value": "2 OMEGA + 1 pre-OMEGA"
+  },
+  {
+   "criterion": "scope",
+   "value": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)"
+  },
+  {
+   "criterion": "model_calls",
+   "value": 0
+  }
+ ],
+ "all_pass": true
+}

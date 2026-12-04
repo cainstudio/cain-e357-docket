@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.e357.freeze.v1",
+ "evolution": "E357",
+ "frozen_at": "2026-11-26T12:56:39Z",
+ "preregistration_sha256": "dae9d487bbc1f5c5fbef3f51417a18944042aec844dfc8eb73a51719ea68ca99",
+ "head_at_freeze": "f45497d281f757bc906bc45a1a6dbd994cb3dd9c",
+ "note": "no random draws; the docket design is frozen Engine hash amended before any docket (D1)."
+}
